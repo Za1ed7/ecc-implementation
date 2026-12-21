@@ -1,0 +1,13 @@
+SECURITY NOTICE
+
+This repository is for education and demonstration only.
+
+The example uses a tiny finite field (p = 17), a generator of order 19,
+and fixed private/ephemeral scalars. It is cryptographically insecure.
+Do not use it to encrypt, sign, exchange, or protect real data.
+
+The implementation is a teaching model of point arithmetic and
+EC-ElGamal-style point encryption. It is not a standards-compliant
+cryptographic protocol or production implementation.
+
+Author: Za1ed7
